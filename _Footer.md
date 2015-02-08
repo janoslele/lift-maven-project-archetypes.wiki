@@ -5,16 +5,23 @@ This is a Maven archetype project. Maven archetypes are basically templates that
 
 ### Usage:
 1) Clone this project
+
 2) Select the branch that contains the Lift Maven project configuration that you'd like to use
+
 3) Run mvn install to install the archetye in your local archetype catalog (~/.m2/archetype-catalog.xml)
+
 4) Start creating Lift application using the installed archetype
+
 
 +1) The generated Lift Maven projects will be located in the target directory (in their own (sub)directories). You can copy these directories anywhere and then all you need to do is importing them into your IDE.
 
+
 Also, if you need further Lift project setups, you can easily extend/modify the existing archetypes by changing the source files in src/main/resources (e.g. adding further Maven dependencies, and/or removing others from src/main/resources/archetype-resources/pom.xml, etc.) and then all you need to do is executing mvn install and you can start creating your Lift Maven applications based on these new archetypes.
+
 
 Note:
 You'll find an Eclipse launch file in the top level directory (generate-lift-maven-project.launch)
  to make step (4) as easy as a click of a button. Just run it and it will ask for the groupId, artifactId, package, projectName, etc. of the new Lift project to be generated and then generates the project.
+
 
 Alternatively you can do this step manually by executing: mvn archetype:generate
