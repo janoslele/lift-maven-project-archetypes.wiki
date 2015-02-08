@@ -25,4 +25,5 @@ You'll find an Eclipse launch file in the top level directory (generate-lift-mav
 
 
 Alternatively you can do this step manually by executing: [mvn archetype:generate](http://maven.apache.org/archetype/maven-archetype-plugin/generate-mojo.html)
+
 The details of the archetype that you need to use when creating concrete Lift Maven projects can be found in the main pom.xml (top level directory of this archetype project). This pom.xml determines the groupId, artifactId and version when the archetype itself is installed. Alternatively you can look up the archetypes that are available in your local archetype catalog in ~/.m2/archetype-catalog.xml.
