@@ -24,4 +24,4 @@ You'll find an Eclipse launch file in the top level directory (generate-lift-mav
  to make step (4) as easy as a click of a button. Just run it and it will ask for the groupId, artifactId, package, projectName, etc. of the new Lift project to be generated and then generates the project.
 
 
-Alternatively you can do this step manually by executing: mvn archetype:generate
+Alternatively you can do this step manually by executing: [mvn archetype:generate](http://maven.apache.org/archetype/maven-archetype-plugin/generate-mojo.html)
